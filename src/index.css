@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Subtle editorial paper-grain overlay */
+.editorial-grain {
+  background-image: radial-gradient(rgba(42, 37, 42, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.dark .editorial-grain {
+  background-image: radial-gradient(rgba(250, 246, 240, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 138, 152, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 138, 152, 0.6);
+}
+
+/* Soft gradient text accent */
+.text-gradient-editorial {
+  background: linear-gradient(135deg, #2A252A 0%, #8C5764 55%, #7D69A1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .text-gradient-editorial {
+  background: linear-gradient(135deg, #FAF6F0 0%, #EED1D7 55%, #C3B5D9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
